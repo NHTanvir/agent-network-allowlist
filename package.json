@@ -1,0 +1,42 @@
+{
+  "name": "agent-network-allowlist",
+  "version": "0.1.0",
+  "description": "A local allowlist proxy and hook that limits which domains AI coding agents can reach.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "agent-network-allowlist": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "ai-agents",
+    "security",
+    "egress-filtering",
+    "allowlist",
+    "http-proxy",
+    "claude-code",
+    "codex-cli",
+    "gemini-cli"
+  ]
+}
